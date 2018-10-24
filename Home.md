@@ -13,3 +13,9 @@
 > LANGUAGE_CODE = 'ja'<BR>
 > TIME_ZONE = 'Asia/Tokyo'<BR>
 > USE_TZ = False<BR>
+
+5. DB Migrate<BR>
+`$ python manage.py migrate`<BR>
+
+6. Start Server<BR>
+`$ python manage.py rumserver`<BR>
